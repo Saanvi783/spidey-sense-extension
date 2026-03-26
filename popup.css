@@ -1,0 +1,19 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    width: 220px;
+    padding: 10px;
+}
+
+h2 {
+    color: red;
+}
+
+button {
+    padding: 8px;
+    background: red;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
